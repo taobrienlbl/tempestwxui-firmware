@@ -3,4 +3,4 @@
 Signed firmware releases for TempestWXUI weather displays. Devices check this repository
 for updates through GitHub Pages.
 
-No releases have been published yet.
+`latest.json` names the version that devices offer. They accept only files signed by the author.
