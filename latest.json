@@ -1,0 +1,7 @@
+{
+  "version": "1.0.0",
+  "file": "tempestwxui-1.0.0.bin",
+  "size": 1347584,
+  "sha256": "ed1181edeb44a6208f2f562d0b1c41b53ab57d53e4dbd078a8c571e591adca1c",
+  "notes": "First published version. The device can now find and install updates by itself, from the Update tab."
+}
