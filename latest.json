@@ -1,7 +1,7 @@
 {
-  "version": "1.0.1",
-  "file": "tempestwxui-1.0.1.bin",
-  "size": 1347584,
-  "sha256": "7e97e1c0bc09e12a4fa70187964f214c3a53fee7a1c17fe253ac073319cad887",
-  "notes": "Same as 1.0.0. Published to test automatic installation."
+  "version": "1.0.2",
+  "file": "tempestwxui-1.0.2.bin",
+  "size": 1351680,
+  "sha256": "9b3cfba1be8770b00e90147efddeac38efa375c5d07525d86762cc1ca0027326",
+  "notes": "You can now install an older version from a file, after confirming a warning."
 }
